@@ -1,0 +1,7 @@
+Environment variables used by the package:
+
+* **PEER_ADDRESS:** Public direction of the P2P node to listen
+
+* **PEER_PORT:** Public port of the P2P node to listen
+
+* **WALLET_PORT:** Port used to comunicate the cli with the wallet server, by default 11811
