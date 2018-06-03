@@ -8,7 +8,7 @@ Environment variables used by the package:
 
 * **WALLET_PORT:** Port used to comunicate the cli with the wallet server, by default 11811
 
-* **WALLET_FOLDER:** Folder used to store locally the config of a wallet
+* **WALLET_HOST:** Folder used to store locally the config of a wallet
 
 * **REDIS_PATH:** Address of the redis server
 
