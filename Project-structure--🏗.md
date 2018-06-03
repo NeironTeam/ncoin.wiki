@@ -1,16 +1,21 @@
-Layout
----------
+# Layout
+The project use 
 
+# Structure
 
+## Transaction
 
-Structure
-------------
+## Block
 
-# Wallets
+## Blockchain
 
-# Block
+## Wallet
 
-# Blockchain
+## Cli
 
-Flow
---------
+## Miner
+
+## Server
+
+# Flow
+Bejito vacila pero no hace el gilipolla
