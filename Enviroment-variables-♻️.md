@@ -1,4 +1,4 @@
-Environment variables used by the package:
+Environment variables used by the project:
 
 * **PEER_ADDRESS:** Public direction of the P2P node to listen
 
