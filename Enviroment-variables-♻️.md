@@ -4,11 +4,11 @@ Environment variables used by the package:
 
 * **PEER_PORT:** Public port of the P2P node to listen
 
-* **WALLET_PATH:** Address used to comunicate the cli with the wallet server, by default 11811
+* **WALLET_PATH:**  Folder used to store locally the config of a wallet
 
 * **WALLET_PORT:** Port used to comunicate the cli with the wallet server, by default 11811
 
-* **WALLET_HOST:** Folder used to store locally the config of a wallet
+* **WALLET_HOST:** Address used to comunicate the cli with the wallet server, by default 11811
 
 * **REDIS_PATH:** Address of the redis server
 
