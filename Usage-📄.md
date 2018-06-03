@@ -6,7 +6,7 @@ Requirements:
 * Redis
 * ...
 
-Exection
+Execution
 -------------
 
 
