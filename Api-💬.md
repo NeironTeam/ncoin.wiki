@@ -13,3 +13,9 @@ A normal API call will have the structure features bellow:
 | check-transaction | hash                             | json struct    | Check if a transaction have been completed successfully (it appears in the longest chain, verified with a Merkel tree) |
 | balance           | address string                   | amount float64 | Gives a balance of an adreess. If an address it is not specified, will check the address of the wallet |
 | chain             | nblocks int                      | json struct    | Manly used for debugging, it returns the last _nblocks_ of the longest chain |
+
+
+Server-Redis communication
+----------------------
+
+The blockchain is stored in a `Redis` data base, typically in a Docker container. The Redis entry point its secified by the variables `REDIS_PATH` and `REDIS_PORT`. The communication happens as specified in the [Redis Go documentation](https://godoc.org/github.com/go-redis/redis)
