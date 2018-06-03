@@ -1,1 +1,16 @@
-This is the project structure.
+Layout
+---------
+
+
+
+Structure
+------------
+
+# Wallets
+
+# Block
+
+# Blockchain
+
+Flow
+--------
